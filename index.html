@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" class="notranslate" translate="no">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google" content="notranslate">
+  <title>DailyDictation — Learn Listening &amp; Writing Easily and Interactively</title>
+  <meta name="description" content="Interactive English listening and writing practice with short story videos and native audio conversations.">
+
+  <!-- Typography & Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+  <!-- Ambient Blur Blobs -->
+  <div class="bg-blur-blob blob-primary"></div>
+  <div class="bg-blur-blob blob-accent"></div>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav class="navbar navlearn navbar-expand-lg" id="mainNavbar">
+    <div class="container">
+      <a class="navbar-brand border-0 bg-transparent p-0" href="index.html">
+        <span class="brand-mark"><i class="bi bi-headphones"></i></span>
+        DailyDictation
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="bi bi-list" style="font-size:1.6rem;"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#flow">How It Works</a></li>
+          <li class="nav-item"><a class="nav-link" href="#topicsSection">Topics</a></li>
+          <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <button class="student-pill" id="studentPill" type="button" title="Identitas Siswa">
+              <i class="bi bi-person-circle"></i> Login Siswa
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-6">
+          <span class="hero-eyebrow">
+            <i class="bi bi-mortarboard-fill"></i> English Subject · Listening &amp; Writing
+          </span>
+          <h1 class="hero-title">
+            Learn <span class="text-primary-brand">Listening &amp; Writing</span> Easily and Interactively
+          </h1>
+          <p class="hero-subtitle">Watch. Listen. Type. Improve your English step by step.</p>
+          <p class="hero-desc">
+            DailyDictation helps you master English listening and spelling through short story videos and real-life audio conversations — right from your phone or laptop.
+          </p>
+          <div class="d-grid d-sm-flex flex-sm-wrap gap-3 mb-4">
+            <button class="btn btn-brand-primary btn-lg-pill" id="btnContinueLearning" type="button">
+              Start Learning <i class="bi bi-arrow-right ms-1"></i>
+            </button>
+            <a href="#flow" class="btn btn-brand-outline btn-lg-pill">
+              See How It Works
+            </a>
+          </div>
+          <div class="d-flex flex-wrap gap-3">
+            <div class="stat-pill">
+              <span class="icon-box bg-soft-primary text-primary-brand"><i class="bi bi-collection-play"></i></span>
+              <div>
+                <div class="fw-semibold" style="font-size:0.9rem;" id="heroLessonCount">11 Lessons</div>
+                <div class="text-muted-brand" style="font-size:0.75rem;" id="heroFormatSplit">3 video · 8 audio</div>
+              </div>
+            </div>
+            <div class="stat-pill">
+              <span class="icon-box bg-soft-accent text-accent-brand"><i class="bi bi-trophy"></i></span>
+              <div>
+                <div class="fw-semibold" style="font-size:0.9rem;" id="statCompleted">0 / 11 Done</div>
+                <div class="text-muted-brand" style="font-size:0.75rem;">Avg score: <span id="statAvgScore">—</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="hero-illustration position-relative" style="max-width:460px; margin:0 auto;">
+            <div class="blob-shape" style="width:300px;height:300px;background:var(--color-primary-light);top:10%;right:0;"></div>
+            <div class="blob-shape" style="width:160px;height:160px;background:var(--color-accent-light);bottom:0;left:0;"></div>
+            <svg viewBox="0 0 420 380" xmlns="http://www.w3.org/2000/svg" style="position:relative;z-index:1;width:100%;height:auto;">
+              <g>
+                <path d="M45 125 L200 100 L200 300 L45 320 Z" fill="#FFFFFF" stroke="#4F46E5" stroke-width="4" stroke-linejoin="round" />
+                <path d="M200 100 L355 125 L355 320 L200 300 Z" fill="#FFFFFF" stroke="#4F46E5" stroke-width="4" stroke-linejoin="round" />
+                <line x1="75" y1="155" x2="170" y2="143" stroke="#DBEAFE" stroke-width="6" stroke-linecap="round" />
+                <line x1="75" y1="185" x2="170" y2="173" stroke="#DBEAFE" stroke-width="6" stroke-linecap="round" />
+                <line x1="75" y1="215" x2="170" y2="203" stroke="#DBEAFE" stroke-width="6" stroke-linecap="round" />
+                <rect x="232" y="156" width="8" height="24" rx="4" fill="#C7D2FE" />
+                <rect x="248" y="144" width="8" height="44" rx="4" fill="#4F46E5" />
+                <rect x="264" y="152" width="8" height="32" rx="4" fill="#6366F1" />
+                <rect x="280" y="138" width="8" height="54" rx="4" fill="#4F46E5" />
+                <rect x="296" y="150" width="8" height="34" rx="4" fill="#C7D2FE" />
+                <rect x="312" y="160" width="8" height="20" rx="4" fill="#C7D2FE" />
+              </g>
+              <g fill="#F59E0B">
+                <path d="M320 40 l6 14 15 2 -11 10 3 15 -13 -8 -13 8 3 -15 -11 -10 15 -2 z" />
+                <circle cx="65" cy="62" r="6" />
+                <circle cx="95" cy="42" r="4" />
+              </g>
+              <g transform="translate(170,198)">
+                <path d="M2 10 C2 -14, 58 -14, 58 10" stroke="#4F46E5" stroke-width="6" fill="none" stroke-linecap="round" />
+                <rect x="-4" y="4" width="10" height="18" rx="5" fill="#4F46E5" />
+                <rect x="54" y="4" width="10" height="18" rx="5" fill="#4F46E5" />
+                <circle cx="30" cy="12" r="25" fill="#F59E0B" />
+                <circle cx="22" cy="8" r="3.2" fill="#1E293B" />
+                <circle cx="38" cy="8" r="3.2" fill="#1E293B" />
+                <path d="M18 18 Q30 27 42 18" stroke="#1E293B" stroke-width="3" fill="none" stroke-linecap="round" />
+                <rect x="8" y="36" width="44" height="46" rx="14" fill="#4F46E5" />
+              </g>
+              <g transform="translate(302,252)">
+                <circle cx="0" cy="0" r="30" fill="#10B981" />
+                <path d="M-11 0 L-3 9 L12 -10" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LEARNING FLOW ================= -->
+  <section class="section-py" id="flow">
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-label"><i class="bi bi-signpost-split"></i> Learning Flow</span>
+        <h2 class="section-heading">What You Will Do Here</h2>
+        <p class="text-muted-brand mx-auto" style="max-width:560px;">
+          Follow four simple steps to improve your listening and writing — from watching or listening to instant feedback.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-6 col-lg-3">
+          <div class="card-brand p-4 text-center h-100">
+            <div class="icon-badge bg-soft-primary text-primary-brand mx-auto"><i class="bi bi-play-circle"></i></div>
+            <h5 class="mb-1" style="font-size:1rem;">1. Watch or Listen</h5>
+            <p class="text-muted-brand mb-0" style="font-size:0.85rem;">Play short story video clips or native audio at 0.75x or 1.0x speed.</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="card-brand p-4 text-center h-100">
+            <div class="icon-badge bg-soft-accent text-accent-brand mx-auto"><i class="bi bi-keyboard"></i></div>
+            <h5 class="mb-1" style="font-size:1rem;">2. Type &amp; Complete</h5>
+            <p class="text-muted-brand mb-0" style="font-size:0.85rem;">Type the exact sentence you hear and use hints if you need help.</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="card-brand p-4 text-center h-100">
+            <div class="icon-badge bg-soft-success text-success-brand mx-auto"><i class="bi bi-patch-check"></i></div>
+            <h5 class="mb-1" style="font-size:1rem;">3. Instant Check</h5>
+            <p class="text-muted-brand mb-0" style="font-size:0.85rem;">See word-by-word highlights to spot spelling and listening gaps.</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3">
+          <div class="card-brand p-4 text-center h-100">
+            <div class="icon-badge bg-soft-primary text-primary-brand mx-auto"><i class="bi bi-bar-chart-line"></i></div>
+            <h5 class="mb-1" style="font-size:1rem;">4. Save &amp; Submit</h5>
+            <p class="text-muted-brand mb-0" style="font-size:0.85rem;">Your best score is saved and sent directly to your teacher portal.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TOPICS SECTION ================= -->
+  <section class="section-py pt-2" id="topicsSection">
+    <div class="container">
+      <div class="text-center mb-4">
+        <span class="section-label"><i class="bi bi-collection"></i> Learning Topics</span>
+        <h2 class="section-heading">Choose a Topic to Start</h2>
+        <p class="text-muted-brand mx-auto" style="max-width:540px;">
+          Explore fairy tale video stories, short narratives, and daily English conversations.
+        </p>
+      </div>
+
+      <div class="row g-4" id="topicsGrid"></div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer-brand" id="mainFooter">
+    <div class="container">
+      <div class="row align-items-center g-3">
+        <div class="col-md-6 d-flex align-items-center gap-2">
+          <span class="brand-mark"><i class="bi bi-headphones"></i></span>
+          <div>
+            <div class="fw-semibold">DailyDictation</div>
+            <div class="text-muted-brand" style="font-size:0.8rem;">Interactive English Listening &amp; Writing</div>
+          </div>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <p class="text-muted-brand mb-0" style="font-size:0.82rem;">Digital Learning Media — English<br>Listen, Type &amp; Improve</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Student Profile Switch Modal -->
+  <div class="modal-backdrop hide" id="studentModal" role="dialog" aria-modal="true" aria-labelledby="studentModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="section-label mb-2"><i class="bi bi-mortarboard"></i> Student Identity</span>
+          <h2 id="studentModalTitle" style="font-size:1.35rem;margin:0">Profil Siswa</h2>
+        </div>
+        <button class="modal-close" id="closeStudentModal" type="button" aria-label="Close">✕</button>
+      </div>
+      <p class="text-muted-brand" style="font-size:.86rem;margin:.4rem 0 1.1rem">
+        Ubah data siswa atau klik Ganti Siswa untuk kembali ke halaman Login.
+      </p>
+      <form id="studentForm">
+        <div class="form-group">
+          <label for="studentNameInput">Nama Lengkap</label>
+          <input type="text" id="studentNameInput" class="form-control" placeholder="Contoh: Budi Santoso" required>
+        </div>
+        <div class="form-group">
+          <label for="studentClassSelect">Kelas</label>
+          <select id="studentClassSelect" class="form-control" required>
+            <option value="">— Pilih Kelas —</option>
+            <option value="XA">XA</option>
+            <option value="XB">XB</option>
+            <option value="XC">XC</option>
+            <option value="XD">XD</option>
+            <option value="XIA">XIA</option>
+            <option value="XIB">XIB</option>
+            <option value="XIC">XIC</option>
+            <option value="XIIA">XIIA</option>
+            <option value="XIIB">XIIB</option>
+            <option value="XIIC">XIIC</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="studentNisInput">No. Absen / NIS <span class="text-muted-brand">(Opsional)</span></label>
+          <input type="text" id="studentNisInput" class="form-control" placeholder="Contoh: 12 / 2026001">
+        </div>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-brand-outline btn-sm-pill" id="logoutStudentBtn">Ganti Siswa</button>
+          <button type="submit" class="btn btn-brand-primary flex-grow-1">Simpan Perubahan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
